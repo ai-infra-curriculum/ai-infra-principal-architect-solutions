@@ -1,5 +1,12 @@
 # Versions
 
+## 2026-11
+
+| Date | Work ID | Scope | Title |
+|---|---|---|---|
+| 2026-11-28 | `fill-mod-603-multi-year-investment-solutions` | `mod-603-multi-year-investment` | Fill mod-603-multi-year-investment module exercise solutions |
+
+
 ## 2026-08
 
 | Date | Work ID | Scope | Title |
