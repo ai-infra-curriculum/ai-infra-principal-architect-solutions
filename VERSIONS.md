@@ -1,5 +1,12 @@
 # Versions
 
+## 2026-11
+
+| Date | Work ID | Scope | Title |
+|---|---|---|---|
+| 2026-11-28 | `fill-mod-605-tech-debt-modernization-solutions` | `mod-605-tech-debt-modernization` | Fill mod-605-tech-debt-modernization module exercise solutions |
+
+
 ## 2026-08
 
 | Date | Work ID | Scope | Title |
