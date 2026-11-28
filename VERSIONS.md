@@ -1,5 +1,12 @@
 # Versions
 
+## 2026-11
+
+| Date | Work ID | Scope | Title |
+|---|---|---|---|
+| 2026-11-28 | `fill-mod-604-stakeholder-coalition-solutions` | `mod-604-stakeholder-coalition` | Fill mod-604-stakeholder-coalition module exercise solutions |
+
+
 ## 2026-08
 
 | Date | Work ID | Scope | Title |

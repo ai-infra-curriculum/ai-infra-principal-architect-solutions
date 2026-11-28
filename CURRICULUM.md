@@ -29,3 +29,4 @@ Auto-appended by the AICG runner. One row per verified work item. Edit the rest 
 |---|---|---|---|
 | 2026-08-01 | `fill-project-03-governance-framework-solution` | `project-03-governance-framework` | Author solution artifact for project-03-governance-framework |
 | 2026-08-04 | `fill-project-04-ma-integration-solution` | `project-04-ma-integration` | Author solution artifact for project-04-ma-integration |
+| 2026-11-28 | `fill-mod-604-stakeholder-coalition-solutions` | `mod-604-stakeholder-coalition` | Fill mod-604-stakeholder-coalition module exercise solutions |
