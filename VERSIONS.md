@@ -5,6 +5,8 @@
 | Date | Work ID | Scope | Title |
 |---|---|---|---|
 | 2026-11-28 | `fill-mod-604-stakeholder-coalition-solutions` | `mod-604-stakeholder-coalition` | Fill mod-604-stakeholder-coalition module exercise solutions |
+| 2026-11-28 | `fill-mod-603-multi-year-investment-solutions` | `mod-603-multi-year-investment` | Fill mod-603-multi-year-investment module exercise solutions |
+| 2026-11-28 | `fill-mod-602-industry-standards-solutions` | `mod-602-industry-standards` | Fill mod-602-industry-standards module exercise solutions |
 
 
 ## 2026-08
